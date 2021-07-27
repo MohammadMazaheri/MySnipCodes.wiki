@@ -105,10 +105,10 @@ Also you can pass a QObject to Qml but you should know that simple supported typ
 “QVariantList and QVariantMap to JavaScript Array and Object
 The QML engine provides automatic type conversion between QVariantList and JavaScript arrays, and between QVariantMap and JavaScript objects.”
 The following link will help you achieve what you want:
-You can view or download the codes from github by this link.
+You can view or download the codes from github by this [link](https://github.com/MohammadMazaheri/MySnipCodes/tree/main/QListToQml).
 
 ### main.qml
-
+``
 `import QtQuick 2.12`
 `import QtQuick.Controls 2.5`
 `import QtQuick.Layouts 1.12`
